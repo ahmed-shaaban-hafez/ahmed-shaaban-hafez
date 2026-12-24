@@ -6,5 +6,5 @@
 
 **Repos**
 
-- [Flutter course](https://github.com/ahmed-shaaban-hafez/Flutter-Development)
-- [Android course](https://github.com/ahmed-shaaban-hafez/Android-Development)
+- [Flutter](https://github.com/ahmed-shaaban-hafez/Flutter-Development)
+- [Android](https://github.com/ahmed-shaaban-hafez/Android-Development)
